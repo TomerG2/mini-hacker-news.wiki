@@ -9,7 +9,7 @@
 * Navigate to http://localhost:8080/posts
   * you should see the following response: `{"posts":[]}`
 
-## Run in IDE
+## Run in IDE and test Posts API
 * Stop service from running in docker: `docker-compose stop hacker_server`
 * Run only mongodb with local env: `docker-compose --env-file ./env/local.env up -d mongodb`
 * Run `main.go` 
