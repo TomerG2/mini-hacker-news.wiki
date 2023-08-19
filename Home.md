@@ -5,8 +5,11 @@
 * Run `main.go` 
   * Configure `env.local` as env file for your ide
 
-## Run in docker
+## Build Docker-Compose and test Posts API
 * This will run both server and mongodb in docker: `docker-compose --env-file ./env/docker.env up --build -d`
+  * Don't forget to stop your IDE so there won't be a conflict on port 8080
+* Navigate to http://localhost:8080/posts
+  * you should see the following response: `{"posts":[]}`
 
 ## Run in IDE
 * This will run only mongodb in docker: `docker-compose --env-file ./env/local.env up -d mongodb`
